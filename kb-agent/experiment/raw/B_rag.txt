@@ -1,0 +1,5 @@
+База знань не містить повної інформації для відповіді на це питання.
+
+[rag] LLM calls: 1, embedding calls: 1, time: 2.75 s
+citations: {"cited": 0, "valid": 0, "invalid": [], "grounded": false}
+saved: traces/rag_20261204_162552.json

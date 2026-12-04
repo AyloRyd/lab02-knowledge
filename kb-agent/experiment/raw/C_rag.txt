@@ -1,0 +1,5 @@
+У наданих фрагментах немає інформації про всі критерії оцінювання міста у Flanr та правило округлення запропонованої оцінки.
+
+[rag] LLM calls: 1, embedding calls: 1, time: 7.34 s
+citations: {"cited": 0, "valid": 0, "invalid": [], "grounded": false}
+saved: traces/rag_20261204_162720.json

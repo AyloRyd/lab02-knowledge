@@ -1,0 +1,5 @@
+Поточне місто може бути лише одне [[Міста, де жив користувач#Правила]].
+
+[rag] LLM calls: 1, embedding calls: 1, time: 6.76 s
+citations: {"cited": 1, "valid": 1, "invalid": [], "grounded": true}
+saved: traces/rag_20261204_162448.json
