@@ -1,0 +1,5 @@
+База знань не містить інформації про те, як Flanr заробляє на бронюванні житла.
+
+[rag] LLM calls: 1, embedding calls: 1, time: 2.30 s
+citations: {"cited": 0, "valid": 0, "invalid": [], "grounded": false}
+saved: traces/rag_20261204_162824.json

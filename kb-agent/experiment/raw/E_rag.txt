@@ -1,0 +1,5 @@
+Для Німеччини тайл будується за 7-40 мс (медіана) [[Тайли міст#Швидкість і альтернатива]].
+
+[rag] LLM calls: 1, embedding calls: 1, time: 4.11 s
+citations: {"cited": 1, "valid": 1, "invalid": [], "grounded": true}
+saved: traces/rag_20261204_162948.json

@@ -1,0 +1,28 @@
+$ uv run python -m kb.indexer --rebuild   # 1) первинний
+vault: /home/ayloryd/Documents/nure/7/ai/kb-vault
+index: added 20, updated 0, unchanged 0, deleted 0, chunks written 82
+collection 'obsidian_kb': 82 chunks, embedding calls: 20, time: 45.2 s
+
+$ uv run python -m kb.indexer   # 2) повторний без змін
+vault: /home/ayloryd/Documents/nure/7/ai/kb-vault
+index: added 0, updated 0, unchanged 20, deleted 0, chunks written 0
+collection 'obsidian_kb': 82 chunks, embedding calls: 0, time: 0.0 s
+
+$ uv run python -m kb.indexer   # 3) після редагування нотатки «Поселення без меж»
+vault: /home/ayloryd/Documents/nure/7/ai/kb-vault
+index: added 0, updated 1, unchanged 19, deleted 0, chunks written 3
+collection 'obsidian_kb': 82 chunks, embedding calls: 1, time: 1.6 s
+
+$ uv run python -m kb.indexer   # 4) після видалення нотатки «Клієнт API з OpenAPI»
+vault: /home/ayloryd/Documents/nure/7/ai/kb-vault
+index: added 0, updated 0, unchanged 19, deleted 1, chunks written 0
+collection 'obsidian_kb': 78 chunks, embedding calls: 0, time: 0.0 s
+
+$ uv run python -m kb.indexer   # 5) нотатку повернуто
+vault: /home/ayloryd/Documents/nure/7/ai/kb-vault
+index: added 1, updated 0, unchanged 19, deleted 0, chunks written 4
+collection 'obsidian_kb': 82 chunks, embedding calls: 1, time: 1.6 s
+$ uv run python -m kb.indexer --rebuild   # після виключення розділів «Пов'язані нотатки»
+vault: /home/ayloryd/Documents/nure/7/ai/kb-vault
+index: added 20, updated 0, unchanged 0, deleted 0, chunks written 62
+collection 'obsidian_kb': 62 chunks, embedding calls: 20, time: 15.3 s
