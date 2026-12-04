@@ -62,7 +62,9 @@
 
 #code("template-note.md", lang: "markdown")
 
-#placeholder([Граф зв'язків сховища kb-vault в Obsidian (Graph view)])
+#shot("img/graph.png", [Граф зв'язків сховища kb-vault в Obsidian (Graph view)])
+
+Окрема вершина «Нотатка» на рисунку -- це шаблон з папки \_templates, а не нотатка бази знань: індексатор його пропускає, а read_note не відкриває. Щоб шаблон не з'являвся у графі, у налаштуваннях сховища додано виключення \_templates/ (Files and links → Excluded files).
 
 == Архітектура системи
 #figure(
